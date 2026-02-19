@@ -1,0 +1,20 @@
+package com.zeus.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Controller
+@Slf4j
+
+public class HomeController {
+	@GetMapping(value = "/")
+	public String home(Model model) {
+		log.info("home 의 방문을 환영합니다.");
+		model.addAttribute("serverTime", "2026-02-19");
+		return "home";
+	}
+}
