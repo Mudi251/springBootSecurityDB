@@ -18,6 +18,7 @@
 		<c:out value="${logout}" />
 	</h2>
 	<form method="post" action="/login">
+		<!-- 로그인 상태유지 체크박스 -->
 		<div>
 			<input type="text" name="username" value="">
 		</div>
@@ -25,6 +26,9 @@
 			<input type="password" name="password" value="">
 		</div>
 		<div>
+		<div>
+			<input type="checkbox" name="remember-me"> 로그인 상태유지
+		</div>
 			<input type="submit">
 		</div>
 		<sec:csrfInput />
